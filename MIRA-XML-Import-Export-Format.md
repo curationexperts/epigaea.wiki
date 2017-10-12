@@ -9,9 +9,21 @@ tags. Each record *must* have a `<mira_import>` tag
 MIRA Import Metadata
 --------------------
 
-Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadata implementation](https://docs.google.com/spreadsheets/d/1T3EXUvi0IdkRNxsrYrmg4Yx5hDoa5M_IpvBYlzXhrDA/edit).
+Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadata implementation](https://docs.google.com/spreadsheets/d/1T3EXUvi0IdkRNxsrYrmg4Yx5hDoa5M_IpvBYlzXhrDA/edit). 
 
-
+```xml
+        <mira_import xmlns:model="info:fedora/fedora-system:def/model#" xmlns:fcrepo4="http://fedora.info/definitions/v4/repository#" xmlns:iana="http://www.iana.org/assignments/relation/" xmlns:marcrelators="http://id.loc.gov/vocabulary/relators/"                         
+xmlns:dc="http://purl.org/dc/terms/" xmlns:fedoraresourcestatus="http://fedora.info/definitions/1/0/access/ObjState#" xmlns:scholarsphere="http://scholarsphere.psu.edu/ns#" xmlns:opaquehydra="http://opaquenamespace.org/ns/hydra/"                                            
+xmlns:bibframe="http://bibframe.org/vocab/" xmlns:dc11="http://purl.org/dc/elements/1.1/" xmlns:ebucore="http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#" xmlns:premis="http://www.loc.gov/premis/rdf/v1#" xmlns:mads="http://www.loc.gov/mads/rdf/v1#"                   
+xmlns:terms="http://dl.tufts.edu/terms#" xmlns:edm="http://www.europeana.eu/schemas/edm/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">                                                                                            
+          <terms:id>7s75dc36z</terms:id>                                                                                                                                                                                                                                         
+          <model:hasModel>Pdf</model:hasModel>                                                                                                                                                                                                                                   
+          <fcrepo4:created>2017-10-10T21:19:46+00:00</fcrepo4:created>                                                                                                                                                                                                           
+          <fcrepo4:lastModified>2017-10-10T21:19:46+00:00</fcrepo4:lastModified>                                                                                                                                                                                                 
+          <marcrelators:dpt>Leberkas tongue shankle ball tip pork chop pastrami rump boudin.</marcrelators:dpt>                                                                                                                                                                  
+          <dc:title>I Married a Electric Ninjas</dc:title>
+        </mira_import>
+```
 
 Developer Notes
 ---------------
