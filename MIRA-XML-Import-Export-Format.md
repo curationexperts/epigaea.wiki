@@ -14,10 +14,10 @@ Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadat
 Additionally, there are several internal metadata tags: `<terms:id>`, `<terms:filename>`, `<model:hasModel>`, `<fcrepo4:created>`, and `<fcrepo4:lastModified>`. How terms are handled varies slightly across MIRA's various import and export features:
 
 |                 | <terms:id> | <terms:filename> | <model:hasModel> | <fcrepo4:created> | <fcrepo4:lastModified> |
-|-----------------|------|----------|-----|----|----|
-| Archival Import | ignored  | required  | | | |
-| Metadata Import |      |          | | | |
-| Metadata Export |      |          | | | |
+|-----------------|----------|-----------|----------|----------|----------|
+| Archival Import | ignored  | required  | required | ignored  | ignored  |
+| Metadata Import | required | ignored   | ignored  | ignored  | ignored  |
+| Metadata Export | exported | ignored   | exported | exported | exported |
 
 ```xml
         <mira_import xmlns:model="info:fedora/fedora-system:def/model#" xmlns:fcrepo4="http://fedora.info/definitions/v4/repository#" xmlns:iana="http://www.iana.org/assignments/relation/" xmlns:marcrelators="http://id.loc.gov/vocabulary/relators/"                         
