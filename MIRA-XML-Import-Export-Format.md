@@ -9,7 +9,7 @@ tags. Each record *must* have a `<mira_import>` tag containing the document meta
 MIRA Import Metadata
 --------------------
 
-Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadata implementation](https://docs.google.com/spreadsheets/d/1T3EXUvi0IdkRNxsrYrmg4Yx5hDoa5M_IpvBYlzXhrDA/edit).
+Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadata implementation](https://docs.google.com/spreadsheets/d/1T3EXUvi0IdkRNxsrYrmg4Yx5hDoa5M_IpvBYlzXhrDA/edit). Additionally, there are several internal metadata tags: `<terms:id>`,
 
 How terms are handled varies slightly across MIRA's various import and export features.
 
