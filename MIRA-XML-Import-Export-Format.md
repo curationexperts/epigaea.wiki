@@ -9,10 +9,16 @@ tags. Each record *must* have a `<mira_import>` tag containing the document meta
 MIRA Import Metadata
 --------------------
 
-Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadata implementation](https://docs.google.com/spreadsheets/d/1T3EXUvi0IdkRNxsrYrmg4Yx5hDoa5M_IpvBYlzXhrDA/edit). Additionally, there are several internal metadata tags: `<terms:id>`,
+Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadata Termimplementation](https://docs.google.com/spreadsheets/d/1T3EXUvi0IdkRNxsrYrmg4Yx5hDoa5M_IpvBYlzXhrDA/edit). 
 
-How terms are handled varies slightly across MIRA's various import and export features.
+Additionally, there are several internal metadata tags: `<terms:id>`, `<terms:filename>`, `<model:hasModel>`, `<fcrepo4:created>`, and `<fcrepo4:lastModified>`. How terms are handled varies slightly across MIRA's various import and export features:
 
+|                 | <terms:id> | <terms:filename> | <model:hasModel> | <fcrepo4:created> | <fcrepo4:lastModified> |
+|-----------------|------|----------|-----|----|----|
+| Archival Import | ignored  | required  | | | |
+| Metadata Import |      |          | | | |
+| Metadata Export |      |          | | | |
+|-----------------|------|----------|-|-|-|
 ```xml
         <mira_import xmlns:model="info:fedora/fedora-system:def/model#" xmlns:fcrepo4="http://fedora.info/definitions/v4/repository#" xmlns:iana="http://www.iana.org/assignments/relation/" xmlns:marcrelators="http://id.loc.gov/vocabulary/relators/"                         
 xmlns:dc="http://purl.org/dc/terms/" xmlns:fedoraresourcestatus="http://fedora.info/definitions/1/0/access/ObjState#" xmlns:scholarsphere="http://scholarsphere.psu.edu/ns#" xmlns:opaquehydra="http://opaquenamespace.org/ns/hydra/"                                            
