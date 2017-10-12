@@ -18,7 +18,7 @@ Additionally, there are several internal metadata tags: `<terms:id>`, `<terms:fi
 | Archival Import | ignored  | required  | | | |
 | Metadata Import |      |          | | | |
 | Metadata Export |      |          | | | |
-|-----------------|------|----------|-|-|-|
+
 ```xml
         <mira_import xmlns:model="info:fedora/fedora-system:def/model#" xmlns:fcrepo4="http://fedora.info/definitions/v4/repository#" xmlns:iana="http://www.iana.org/assignments/relation/" xmlns:marcrelators="http://id.loc.gov/vocabulary/relators/"                         
 xmlns:dc="http://purl.org/dc/terms/" xmlns:fedoraresourcestatus="http://fedora.info/definitions/1/0/access/ObjState#" xmlns:scholarsphere="http://scholarsphere.psu.edu/ns#" xmlns:opaquehydra="http://opaquenamespace.org/ns/hydra/"                                            
