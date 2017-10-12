@@ -18,7 +18,7 @@ Developer Notes
 
 Terms added to the Tufts models with `property :term, predicate: RDF::URI('http://example.com/term')` are automatically supported by the import/export process. 
 
-`Tufts::MiraXmlMapping` will attempt to infer the namespace from the predicate using `#qname`. In practice, this means an `RDF::Vocabulary` must be defined; e.g. the following sets the namespace `xmlns:scholarsphere="http://scholarsphere.psu.edu/ns#`.
+`Tufts::MiraXmlMapping` will attempt to infer the namespace from the predicate using `#qname`. In practice, this means an `RDF::Vocabulary` must be defined; e.g. the following sets the namespace `xmlns:scholarsphere="http://scholarsphere.psu.edu/ns#`:
 
 ```ruby
 class Scholarsphere < RDF::Vocabulary('http://scholarsphere.psu.edu/ns#')
