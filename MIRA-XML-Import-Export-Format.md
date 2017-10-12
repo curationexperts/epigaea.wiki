@@ -4,12 +4,14 @@ Document Structure
 The MIRA XML format for import and export structures records using a subset of the OAI-PMH [ListRecords](http://www.openarchives.org/OAI/openarchivesprotocol.html#ListRecords) response format. 
 
 A valid document consists of a root `<OAI-PMH>` node, and a `<ListRecords>` containing a zero or more `<record>`  
-tags. Each record *must* have a `<mira_import>` tag 
+tags. Each record *must* have a `<mira_import>` tag containing the document metadata.
 
 MIRA Import Metadata
 --------------------
 
-Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadata implementation](https://docs.google.com/spreadsheets/d/1T3EXUvi0IdkRNxsrYrmg4Yx5hDoa5M_IpvBYlzXhrDA/edit). 
+Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadata implementation](https://docs.google.com/spreadsheets/d/1T3EXUvi0IdkRNxsrYrmg4Yx5hDoa5M_IpvBYlzXhrDA/edit).
+
+How terms are handled varies slightly across MIRA's various import and export features.
 
 ```xml
         <mira_import xmlns:model="info:fedora/fedora-system:def/model#" xmlns:fcrepo4="http://fedora.info/definitions/v4/repository#" xmlns:iana="http://www.iana.org/assignments/relation/" xmlns:marcrelators="http://id.loc.gov/vocabulary/relators/"                         
