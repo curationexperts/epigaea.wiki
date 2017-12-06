@@ -36,12 +36,10 @@ xmlns:terms="http://dl.tufts.edu/terms#" xmlns:edm="http://www.europeana.eu/sche
 Valid Values for Metadata Fields
 ---------------
 
-| XML Tag         | Possible Values (XML) | Corresponding UI Label |
+| XML Tag         | Possible Values (XML) | Notes |
 |-----------------|----------|----------|
-| tufts:visibility | open | Public | 
-| tufts:visibility | authenticated | Tufts University |
-| tufts:visibility | restricted | Private |
-| model:hasModel | Pdf,  | N/A |
+| tufts:visibility | open, authenticated, restricted | Corresponds to these labels in the UI: Public, Tufts University, Private | 
+| model:hasModel | Pdf, Audio, Video, Ead, Tei, GenericObject, Image, VotingRecord, Rcr | These values are case-sensitive. |
 
 Developer Notes
 ---------------
