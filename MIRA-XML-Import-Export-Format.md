@@ -33,6 +33,15 @@ xmlns:terms="http://dl.tufts.edu/terms#" xmlns:edm="http://www.europeana.eu/sche
         </mira_import>
 ```
 
+Valid Values for Metadata Fields
+---------------
+
+| XML Tag         | Possible Values (XML) | Corresponding UI Label |
+|-----------------|----------|----------|
+| tufts:visibility | open | Public | 
+| tufts:visibility | authenticated | Tufts University |
+| tufts:visibility | restricted | Private |
+
 Developer Notes
 ---------------
 
