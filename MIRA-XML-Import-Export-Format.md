@@ -41,6 +41,7 @@ Valid Values for Metadata Fields
 | tufts:visibility | open | Public | 
 | tufts:visibility | authenticated | Tufts University |
 | tufts:visibility | restricted | Private |
+| model:hasModel | Pdf,  | N/A |
 
 Developer Notes
 ---------------
