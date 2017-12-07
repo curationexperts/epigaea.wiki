@@ -38,8 +38,8 @@ Valid Values for Metadata Fields
 
 | XML Tag | Possible Values (XML) | Notes |
 |---------|-----------------------|-------|
-| tufts:visibility | open, authenticated, restricted | Corresponds to these labels in the UI: Public, Tufts University, Private | 
-| model:hasModel | Pdf, Audio, Video, Ead, Tei, GenericObject, Image, VotingRecord, Rcr | These values are case-sensitive.  For example, "Pdf" cannot be written as "PDF" or "pdf". |
+| tufts:visibility | `open`, `authenticated`, `restricted` | Corresponds to these labels in the UI: Public, Tufts University, Private | 
+| model:hasModel | `Pdf`, `Audio`, `Video`, `Ead`, `Tei`, `GenericObject`, `Image`, `VotingRecord`, `Rcr` | These values are case-sensitive.  For example, "Pdf" cannot be written as "PDF" or "pdf". |
 | dc:type | The possible values are the "id" fields in the [Resource Types file](https://github.com/curationexperts/epigaea/blob/master/config/authorities/resource_types.yml) | For example, if you want "image" type, then the value in the XML file should be: `http://purl.org/dc/dcmitype/Image` |
 
 Developer Notes
