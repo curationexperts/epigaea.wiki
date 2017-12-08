@@ -43,6 +43,7 @@ Valid Values for Metadata Fields
 | model:hasModel | `Pdf`, `Audio`, `Video`, `Ead`, `Tei`, `GenericObject`, `Image`, `VotingRecord`, `Rcr` | These values are case-sensitive.  For example, "Pdf" cannot be written as "PDF" or "pdf". |
 | dc:type | The possible values are the "id" fields in the [Resource Types file](https://github.com/curationexperts/epigaea/blob/master/config/authorities/resource_types.yml) | For example, if you want "image" type, then the value in the XML file should be: `http://purl.org/dc/dcmitype/Image` |
 | edm:rights | The possible values are the "id" fields in the [Rights Statement file](https://github.com/curationexperts/epigaea/blob/master/config/authorities/rights_statements.yml) | For example, if you want "Attribution 2.0 Generic" rights statement, then the XML file should contain: `http://creativecommons.org/licenses/by/2.0` |
+| tufts:displays_in | The possible values are listed in the [Displays file](https://github.com/curationexperts/epigaea/blob/master/config/authorities/displays.yml) | |
 |premis:hasEndDate|free text|See http://id.loc.gov/ontologies/premis.html#p_hasEndDate|
 |dc:extent|free text|See http://dublincore.org/documents/dcmi-terms/#terms-extent|
 
