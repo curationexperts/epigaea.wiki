@@ -62,6 +62,7 @@ To bear a gift for mortals, old or young:</dc:abstract>
   </ListRecords>
 </OAI-PMH>
 ```
-
-Within your XML file make sure you have a filename 
-
+Some fields are required: 
+* A filename must be specified in `<tufts:filename>`
+* A title must be specified in `<dc:title>`
+* 
