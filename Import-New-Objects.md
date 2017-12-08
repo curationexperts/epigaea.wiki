@@ -98,6 +98,6 @@ Imported records will be listed in the queue at the bottom of the page. When all
 
 ![Attach Files](batch-complete.png)
 
-Select the Item ID to navigate to the single item view page for each record.
+Select the Item ID to navigate to the *single item view* page for each record. This page should display the metadata from your XML. You can also see the records Visibility and Publish status following the record's title.
 
 ![Single Item View](single-item-view.png)
