@@ -7,9 +7,15 @@ You can select each record individually by checking the box beside the record ti
 
 ![Selecting Records](selecting-records.png)
 
-Once you have selected all the records you would like to export, click the "Export Metadata" button. 
+## Step Two: Export Metadata
+Once you have selected all the records you would like to export, click the "Export Metadata" button. Depending on how many records you have selected this may take a moment. 
 
 ![Export Button](export-button.png)
 
+While your metadata download is being compiled you will be able to monitor the status from the **Batch Status** page. While in process the Download field will read "N/A." 
 
+![In Progress Export](inprogress-export.png)
 
+When the export is done the status will read "Complete" and there will be a link next to the Download field. Clicking on the link will download the XML file to via your web browser (unless otherwise configured.) 
+
+![Completed Export Download](export-download.png)
