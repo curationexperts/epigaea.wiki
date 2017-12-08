@@ -90,6 +90,7 @@ Click 'add additional files to batch' to reach the **Upload Files** screen. Clic
 
 ![Attach Files](add-to-batch.png)
 
+When your files have been successfully uploaded you will see a green notification at the top of the **Batch Status** page. Click the 'x' to dismiss this banner. From this page you will be able to see when your batch is 'waiting,' 'in progress' and 'complete.' 
 ![Attach Files](batch-status.png)
 ![Attach Files](batch-complete.png)
 
