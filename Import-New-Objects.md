@@ -33,7 +33,7 @@ Here is a sample XML file to use as a template
          <tufts:visibility>open</tufts:visibility>
          <model:hasModel>Pdf</model:hasModel>
          <dc:title>The Project Gutenberg EBook of Sonnets from the Portuguese
-by Browning</dc:title>
+by Browning</dc:title><model:hasModel>
          <dc11:description>
            This eBook is for the use of anyone anywhere at no cost and with
 almost no restrictions whatsoever.  You may copy it, give it away or
@@ -62,7 +62,12 @@ To bear a gift for mortals, old or young:</dc:abstract>
   </ListRecords>
 </OAI-PMH>
 ```
-Some fields are required: 
-* A filename must be specified in `<tufts:filename>`
-* A title must be specified in `<dc:title>`
-* 
+Some fields are required:
+* Specify a filename in `<tufts:filename>`
+* Specify a title in `<dc:title>`
+* Specify a discovery destination in `<tufts:displays_in>`
+  * Valid options include: nowhere, dl, trove, tisch, perseus, elections
+* Specify a work type in `<model:hasModel>`
+  * Valid options include: Audio, Ead, GenericObject, Image, Pdf, Rcr, Tei, Video, VotingRecord
+
+
