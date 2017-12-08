@@ -1,1 +1,3 @@
-placeholder
+The MIRA application also makes it possible to use import services to update the metadata on records already existing within the repository. The process is similar to importing new objects. You can import the XML into MIRA via the **Raw Metadata Batch Replacement** page. You can get reach this page from the administrative dashboard, in the left-hand column of tasks under the heading "Import/Export." Click on Import Metadata.
+
+![Import Button](import-metadata-button.png)
