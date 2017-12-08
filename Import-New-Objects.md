@@ -73,3 +73,12 @@ Some fields are required:
 All other fields are optional. See the complete [metadata profile](MIRA-XML-Import-Export-Format) for all valid options.
 This example only contains one record. You may include as many records as you want. Put each new record in its own ` <record>`.
 
+## Step Two: Import the XML file
+Once you have created your XML file (and have gathered the related object(s) you can import the XML into MIRA via the Archival Content Batch Import page. You can get reach this page from the admin dashboard, in the left-hand column of tasks under the heading "Import/Export." Click on Import Objects.
+
+![Import Objects](nav-button.png)
+
+From the Archival Content Batch Import page select Choose File. Navigate to your XML file and select it. Click Next. 
+
+
+
