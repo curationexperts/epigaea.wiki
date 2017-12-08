@@ -1,4 +1,4 @@
-MIRA provides the ability to import and export data using XML. This document provides instructions for how to accomplish this.
+MIRA provides the ability to import and export data using XML. This document provides instructions for how to use the XML based batch import and export service.
 
 1. [Import new objects](Import-New-Objects)
 1. [Export metadata for existing objects](Export-Metadata-for-Existing-Objects)
