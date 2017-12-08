@@ -90,3 +90,6 @@ This will take you to the Batch Status page. The yellow warning notification ind
 While the application processes your batch ... 
 ![Attach Files](batch-status.png)
 ![Attach Files](batch-complete.png)
+
+Select the Item ID to navigate to the single item view page. 
+
