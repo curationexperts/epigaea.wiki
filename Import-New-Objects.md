@@ -82,10 +82,12 @@ From the **Archival Content Batch Import** page select Choose File. Navigate to 
 
 ![XML Import](upload-xml.png)
 
-This will take you to the **Batch Status** page. The yellow warning notification indicates that your metadata has uploaded and you can now upload the files listed. Click 'add additional files to batch' to reach the **Upload Files** screen. Click 'Add Files...' and navigate as necessary. After the files complete upload click, "Add Files to Batch." 
-
+This will take you to the **Batch Status** page. The yellow warning notification indicates that your metadata has uploaded and you can now upload the files listed.
 
 ![Attach Files](attach-files.png)
+
+Click 'add additional files to batch' to reach the **Upload Files** screen. Click 'Add Files...' and navigate as necessary. After the files complete upload click, "Add Files to Batch." 
+
 ![Attach Files](add-to-batch.png)
 
 ![Attach Files](batch-status.png)
