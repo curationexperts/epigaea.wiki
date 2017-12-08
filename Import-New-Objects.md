@@ -93,3 +93,4 @@ While the application processes your batch ...
 
 Select the Item ID to navigate to the single item view page. 
 
+![Single Item View](single-item-view.png)
