@@ -78,11 +78,11 @@ Once you have created your XML file (and have gathered the related object(s) you
 
 ![Import Objects](nav-button.png)
 
-From the Archival Content Batch Import page select Choose File. Navigate to your XML file and select it. Click Next. 
+From the **Archival Content Batch Import** page select Choose File. Navigate to your XML file and select it. Click Next. 
 
-![XML Import](import-xml.png)
+![XML Import](upload-xml.png)
 
-This will take you to the Batch Status page. The yellow warning notification indicates that your metadata has uploaded and you can now upload the files listed. Click 'add additional files to batch' to reach the Upload Files screen. Click 'Add Files...' and navigate as necessary. After the files complete upload click, "Add Files to Batch." 
+This will take you to the **Batch Status** page. The yellow warning notification indicates that your metadata has uploaded and you can now upload the files listed. Click 'add additional files to batch' to reach the Upload Files screen. Click 'Add Files...' and navigate as necessary. After the files complete upload click, "Add Files to Batch." 
 
 ![Attach Files](attach-files.png)
 ![Attach Files](add-to-batch.png)
@@ -93,3 +93,4 @@ While the application processes your batch ...
 
 Select the Item ID to navigate to the single item view page. 
 
+![Single Item View](single-item-view.png)
