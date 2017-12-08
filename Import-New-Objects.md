@@ -91,9 +91,13 @@ Click 'add additional files to batch' to reach the **Upload Files** screen. Clic
 ![Attach Files](add-to-batch.png)
 
 When your files have been successfully uploaded you will see a green notification at the top of the **Batch Status** page. Click the 'x' to dismiss this banner. From this page you will be able to see when your batch is 'waiting,' 'in progress' and 'complete.' 
+
 ![Attach Files](batch-status.png)
+
+Imported records will be listed in the queue at the bottom of the page. When all the background jobs have finishing running each record in your batch will have an Item ID.
+
 ![Attach Files](batch-complete.png)
 
-Select the Item ID to navigate to the single item view page. 
+Select the Item ID to navigate to the single item view page for each record.
 
 ![Single Item View](single-item-view.png)
