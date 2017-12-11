@@ -1,4 +1,4 @@
-In order to import objects into the MIRA application you need to create an XML file. The XML file creates a link between the metadata for your object and the object itself. To create objects, upload this file via the MIRA application. 
+In order to import objects into the MIRA application you need to create an XML file. The XML file will contain the filenames for files you wish to import, along with metadata describing those files. To create objects, upload this file via the MIRA application. 
 
 ## Step One: Create an XML file
 Here is a sample XML file to use as a template
