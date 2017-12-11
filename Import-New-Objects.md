@@ -86,7 +86,7 @@ If this tag is missing from the XML file, the work will default to `restricted` 
 
 ### Other metadata
 All other fields are optional. See the complete [metadata profile](MIRA-XML-Import-Export-Format) for all valid options.
-This example only contains one record. You may include as many records as you want. Put each new record in its own ` <record>`.
+This is a simple example, with only one record. You may include as many records as you want. Put each new record in its own ` <record>`. For instructions on more complicated importing, for example with multiple file attachments with mixed visibilities, or when creating more than one type of object, see [How to Create Complex Imports](https://github.com/curationexperts/epigaea/wiki/How-to-Create-Complex-Imports).
 
 ## Step Two: Import the XML file
 Once you have created your XML file (and have gathered the related object(s)), you can import the XML into MIRA via the Archival Content Batch Import page. You can get reach this page from the admin dashboard, in the left-hand column of tasks under the heading "Import/Export." Click on Import Objects.
