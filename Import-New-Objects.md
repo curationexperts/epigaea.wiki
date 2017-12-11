@@ -62,6 +62,7 @@ To bear a gift for mortals, old or young:</dc:abstract>
   </ListRecords>
 </OAI-PMH>
 ```
+### Required fields
 Some fields are required:
 * Specify a filename in `<tufts:filename>`
 * Specify a title in `<dc:title>`
@@ -70,6 +71,20 @@ Some fields are required:
 * Specify a work type in `<model:hasModel>`
   * Valid options include: Audio, Ead, GenericObject, Image, Pdf, Rcr, Tei, Video, VotingRecord
 
+### Visibility
+If you wish to specify visibility, you can do so using the `tufts:visibility` element, like this:
+```xml
+<tufts:visibility>open</tufts:visibility>
+```
+
+. Valid options are:
+* open (creates a work which is Public)
+* authenticated (creates a work restricted to authenticated Tufts University users)
+* restricted (creates a Private work)
+
+If this tag is missing from the XML file, the work will default to `restricted` (Private) visibility. 
+
+### Other metadata
 All other fields are optional. See the complete [metadata profile](MIRA-XML-Import-Export-Format) for all valid options.
 This example only contains one record. You may include as many records as you want. Put each new record in its own ` <record>`.
 
