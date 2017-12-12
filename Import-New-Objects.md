@@ -1,7 +1,8 @@
 In order to import objects into the MIRA application you need to create an XML file. The XML file will contain the filenames for files you wish to import, along with metadata describing those files. To create objects, upload this file via the MIRA application. 
 
 ## Step One: Create an XML file
-Here is a sample XML file to use as a template
+Here is a sample XML file. To prevent copy/paste errors, if you would like to use this file, click on [sonnets.xml](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/sonnets.xml) and "Save As."
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH
