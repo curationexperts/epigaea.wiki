@@ -12,7 +12,7 @@ See this [Sample XML describing five records](docs) for reference.
 
 Click Import Objects, from your Dashboard.
 
-![Import Objects](import-metadata-button.png)
+![Import Objects](import-objects-button.png)
 
 Choose your XML describing Five Records from choose file, and click next.
 
