@@ -14,7 +14,7 @@ Click Import Objects, from your Dashboard.
 
 ![Import Objects](nav-button.png)
 
-Choose your XML describing Five Records from choose file, and click next.
+Select the XML file you created that describes the five records from `choose file`, and click next.
 
 ![Choose XML](upload-xml.png)
 
