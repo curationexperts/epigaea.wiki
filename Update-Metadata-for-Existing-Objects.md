@@ -18,89 +18,20 @@ One of the places you can find the item ID is by doing a catalog search.
 
 ![Item ID](terms-id.png)
 
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<OAI-PMH
-  xmlns="http://www.openarchives.org/OAI/2.0/"
-  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xmlns:model="info:fedora/fedora-system:def/model#"
-  xmlns:fcrepo4="http://fedora.info/definitions/v4/repository#"
-  xmlns:iana="http://www.iana.org/assignments/relation/"
-  xmlns:marcrelators="http://id.loc.gov/vocabulary/relators/"
-  xmlns:dc="http://purl.org/dc/terms/"
-  xmlns:fedoraresourcestatus="http://fedora.info/definitions/1/0/access/ObjState#"
-  xmlns:scholarsphere="http://scholarsphere.psu.edu/ns#"
-  xmlns:opaquehydra="http://opaquenamespace.org/ns/hydra/"
-  xmlns:bibframe="http://bibframe.org/vocab/"
-  xmlns:dc11="http://purl.org/dc/elements/1.1/"
-  xmlns:ebucore="http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
-  xmlns:premis="http://www.loc.gov/premis/rdf/v1#"
-  xmlns:mads="http://www.loc.gov/mads/rdf/v1#"
-  xmlns:tufts="http://dl.tufts.edu/terms#"
-  xmlns:edm="http://www.europeana.eu/schemas/edm/"
-  xmlns:foaf="http://xmlns.com/foaf/0.1/"
-  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-  xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
-  <ListRecords>
-    <record>
-      <metadata>
-        <mira_import>
-          <terms:id>b5644r52v</terms:id>
-          <tufts:visibility>open</tufts:visibility>
-          <model:hasModel>Pdf</model:hasModel>
-          <dc:title>The Project Gutenberg EBook of Sonnets from the Portuguese by Elizabeth Browning</dc:title>
-          <tufts:displays_in>dl</tufts:displays_in>
-          <dc11:description>
-            This eBook is for the use of anyone anywhere at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.net</dc11:description>
-          <dc:abstract>
-            I thought once how Theocritus had sung Of the sweet years, the dear and wished-for years, Who each one in a gracious hand appears To bear a gift for mortals, old or young:</dc:abstract>
-          <dc11:creator>Browning, Elizabeth Barrett</dc11:creator>
-          <dc:publisher>Caradoc Press</dc:publisher>
-          <dc:created>09/14/2002</dc:created>
-          <dc:available>02/26/2017</dc:available>
-          <dc:type>http://purl.org/dc/dcmitype/Text</dc:type>
-          <dc:format>application/pdf</dc:format>
-          <mads:PersonalName>Browning, Elizabeth</mads:PersonalName>
-          <mads:CorporateName>PROJECT GUTENBERG</mads:CorporateName>
-          <dc:subject>Poetry</dc:subject>
-          <dc:subject>Portuguese</dc:subject>
-          <dc:subject>Sonnets</dc:subject>
-          <dc:subject>Project Gutenberg</dc:subject>
-        </mira_import>
-      </metadata>
-    </record>
-    <record>
-      <metadata>
-        <mira_import>
-          <terms:id>gf06g267d</terms:id>
-          <tufts:visibility>open</tufts:visibility>
-          <model:hasModel>Pdf</model:hasModel>
-          <dc:title>Volume 2: Sonnets from the Portuguese by Elizabeth Browning</dc:title>
-          <tufts:displays_in>dl</tufts:displays_in>
-          <dc11:description>
-            I thought once how Theocritus had sung Of the sweet years, the dear and wished-for years, Who each one in a gracious hand appears To bear a gift for mortals, old or young:</dc11:description>
-          <dc11:creator>Browning, Elizabeth Barrett</dc11:creator>
-          <dc:publisher>Caradoc Press</dc:publisher>
-          <dc:created>09/14/2002</dc:created>
-          <dc:available>02/26/2017</dc:available>
-          <dc:type>http://purl.org/dc/dcmitype/Text</dc:type>
-          <dc:format>application/pdf</dc:format>
-          <mads:PersonalName>Browning, Elizabeth</mads:PersonalName>
-          <mads:CorporateName>PROJECT GUTENBERG</mads:CorporateName>
-          <dc:subject>Poetry</dc:subject>
-          <dc:subject>Portuguese</dc:subject>
-          <dc:subject>Sonnets</dc:subject>
-          <dc:subject>Project Gutenberg</dc:subject>
-        </mira_import>
-      </metadata>
-    </record>
-  </ListRecords>
-</OAI-PMH>
+Below is a snapshot of a code snippet for an updated XML file with two records. Notice the item IDs.
 
-```
+![Code Snippet Screenshot](updated-xml.png)
 
 
 ## Step Three: Import Updated XML
-You can import the XML into MIRA via the **Raw Metadata Batch Replacement** page. You can get reach this page from the administrative dashboard, in the left-hand column of tasks under the heading "Import/Export." Click on Import Metadata.
+When you are satisfied with your updates, import the XML via the **Raw Metadata Batch Replacement** page. You will need to log into the MIRA application and navigate to the admin dashboard. The feature is called, "Import Metadata" and can be found in the left-hand column of tasks under the heading "Import/Export." Click on Import Metadata.
 
 ![Import Button](import-metadata-button.png)
+
+From this point on the process is very similar to New Object Import expect that you will not be attaching files. From the Raw Metadata Batch Replacement page, select the updated XML file for upload. 
+
+![Raw Metadata Batch Replacement](raw-import.png)
+
+While the batch in being processed you can view progress on the **Batches** page. The page may not load with your import at the top of the queue. Use the ID sort order filter to force the most recent import (hopefully, yours) to the top of the list.
+
+![In Progress Raw Metadata Batch Replacement](inprogress-raw.png)
