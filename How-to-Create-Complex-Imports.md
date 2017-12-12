@@ -34,6 +34,10 @@ Then click the Add Files to Batch button to submit your complete Batch Import of
 
 ![Submit Batch](submit_batch_of_five.png)
 
-You will be taken to another status page, showing the state of your import records. At first they will say "queued".
+You will be taken to another status page, showing the state of your import records. At first they will say "Queued".
 
-![Complete Batch](batch-status-5-queued.png)
+![Queued Batch](batch-status-5-queued.png)
+
+And when they have finished importing, the status will be "Completed".
+
+![Completed Batch](batch-status-5-completed.png)
