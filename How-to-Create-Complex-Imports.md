@@ -6,7 +6,7 @@ These are instructions for imports that create more than one type of object, or 
 
 Inside a record's Metadata tag are the two tags that contain the bulk of the record's data: `<technical_metadata>` and `<mira_import>`. Mira_import must contain the `<tufts:filename></tufts:filename>` tag with a path to the file described by the record. `/Users/Imports/Sonnet_1.pdf`, for example.
 
-See this [Sample XML describing five records](docs) for reference.
+Here is a sample XML file with 5 records in it. To prevent copy/paste errors, if you would like to use this file, click on [5_sample.xml](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_sample.xml) and "Save As."
 
 #### Step Two: Create a New Import
 
@@ -20,7 +20,7 @@ Select the XML file you created that describes the five records from `choose fil
 
 That will take you to the Batch Status page, which will show you a warning that you need to supply files for the five records described in your xml, specifically, from the file paths in your `<mira_import><tufts:filename></tufts:filename></mira_import>` elements.
 
-![Batch Status](batch_status_five_records.png)
+![Batch Status](batch-status-5.png)
 
 Click the `add additional files to this batch` link to add those files. You'll be taken to a page that contains a list of the files you want to upload and buttons for uploading local files.
 
