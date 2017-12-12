@@ -16,7 +16,7 @@ Click Import Objects, from your Dashboard.
 
 Choose your XML describing Five Records from choose file, and click next.
 
-[Link to screenshot of choose file]
+![Choose XML](upload-xml.png)
 
 The Batch Status page will show you a warning that you need to supply files for the five records described in your xml, specifically, from the file paths in your `<mira_import><tufts:filename></tufts:filename></mira_import>` elements.
 
