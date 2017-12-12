@@ -2,7 +2,7 @@ These are instructions for imports that create more than one type of object, or 
 
 ### Example One: Importing Five Individual Objects
 
-#### Step One: Create an XML file with five record elements. 
+#### Step One: Create an XML file with five record elements.
 
 Inside a record's Metadata tag are the two tags that contain the bulk of the record's data: `<technical_metadata>` and `<mira_import>`. Mira_import must contain the `<tufts:filename></tufts:filename>` tag with a path to the file described by the record. `/Users/Imports/Sonnet_1.pdf`, for example.
 
@@ -16,12 +16,20 @@ Click Import Objects, from your Dashboard.
 
 Choose your XML describing Five Records from choose file, and click next.
 
-[Link to screenshot of choose file]
+![Choose Your XML](upload-xml.png)
 
 The Batch Status page will show you a warning that you need to supply files for the five records described in your xml, specifically, from the file paths in your `<mira_import><tufts:filename></tufts:filename></mira_import>` elements.
 
 ![Batch Status](batch_status.png)
 
-Click `add additional files to this batch` link to add those files. You'll be taken to a page that contains a list of the files you want to upload and buttons for uploading local files. Choose `Add Files` to add your five files, then Add Files to Batch to submit your complete Batch Import of xml and pdf files.
+Click `add additional files to this batch` link to add those files. You'll be taken to a page that contains a list of the files you want to upload and buttons for uploading local files.
 
-[Link to screenshot of adding files]
+![Adding the five files](five-files-to-add.png)
+
+Choose `Add Files` to add your five files.
+
+![The five files have been added](five-files-added.png)
+
+Then click the Add Files to Batch button to submit your complete Batch Import of xml and pdf files.
+
+![Submit Batch](submit_batch_of_five.png)
