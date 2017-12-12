@@ -1,3 +1,8 @@
+Sample Metadata files
+---------------------
+
+You can find some [sample metadata XML files](https://github.com/curationexperts/epigaea/tree/master/docs) here.
+
 Document Structure
 -------------------
 
