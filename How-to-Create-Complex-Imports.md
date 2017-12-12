@@ -41,3 +41,17 @@ You will be taken to another status page, showing the state of your import recor
 And when they have finished importing, the status will be "Completed".
 
 ![Completed Batch](batch-status-5-completed.png)
+
+### Example Two: Importing An Object With Six Files, Setting One as Thumbnail
+
+#### Step One: Create an XML file with one record element, and six file elements.
+
+Here is a sample XML file with a record with six files in it, and one designated as the record's thumbnail. To prevent copy/paste errors, if you would like to use this file, click on [5_sample.xml](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/sonnet_with_special_thumbnail.xml) and "Save As."
+
+#### Step Two: Create a New Import
+
+The steps for creating the multiple file import are the same as those above for a multi-record import. In providing the tool with a complete set of files expected by the XML, you have done all you need to (the XML contains all of the data required to correctly create the record).
+
+When you have successfully imported this record, your "Complete" status will look like this:
+
+![Completed Batch](batch-status-thumbnail-completed.png)
