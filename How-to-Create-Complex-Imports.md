@@ -18,11 +18,11 @@ Select the XML file you created that describes the five records from `choose fil
 
 ![Choose XML](upload-xml.png)
 
-The Batch Status page will show you a warning that you need to supply files for the five records described in your xml, specifically, from the file paths in your `<mira_import><tufts:filename></tufts:filename></mira_import>` elements.
+That will take you to the Batch Status page, which will show you a warning that you need to supply files for the five records described in your xml, specifically, from the file paths in your `<mira_import><tufts:filename></tufts:filename></mira_import>` elements.
 
 ![Batch Status](batch_status_five_records.png)
 
-Click `add additional files to this batch` link to add those files. You'll be taken to a page that contains a list of the files you want to upload and buttons for uploading local files.
+Click the `add additional files to this batch` link to add those files. You'll be taken to a page that contains a list of the files you want to upload and buttons for uploading local files.
 
 ![Adding the five files](five-files-to-add.png)
 
