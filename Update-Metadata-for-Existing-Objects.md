@@ -1,4 +1,6 @@
-The MIRA application also makes it possible to use import services to update the metadata on records already existing within the repository. The process is similar to importing new objects. Again, you will need an XML file. However, this time you will not be providing a file to upload. Instead, you will be providing a unique identifier for the record you wish to update, along with the metadata to add or replace. A common way to produce this file would be to export metadata for the records you want to update, make changes to the file, and then import it. 
+The MIRA application also makes it possible to use import services to update metadata on records already existing within the repository. The process is similar to importing new objects. Again, you will need an XML file. However, this time you will not be providing a file to upload. Instead, you will be providing a unique identifier for the record you wish to update, along with the metadata to add or replace. 
+
+**NOTE:** The recommended best practice for producing this file would be to first, export metadata for the records you want to update, make changes to the file, and then import it. 
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
