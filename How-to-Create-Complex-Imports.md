@@ -33,3 +33,7 @@ Choose `Add Files` to add your five files.
 Then click the Add Files to Batch button to submit your complete Batch Import of xml and pdf files.
 
 ![Submit Batch](submit_batch_of_five.png)
+
+You will be taken to another status page, showing the state of your import records. At first they will say "queued".
+
+![Complete Batch](batch-status-5-queued.png)
