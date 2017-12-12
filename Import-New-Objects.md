@@ -30,11 +30,12 @@ Here is a sample XML file. To prevent copy/paste errors, if you would like to us
     <record>
       <metadata>
         <mira_import>
-          <tufts:filename>Sonnet_1.pdf</tufts:filename>
+         <tufts:filename>Sonnet_1.pdf</tufts:filename>
          <tufts:visibility>open</tufts:visibility>
          <model:hasModel>Pdf</model:hasModel>
          <dc:title>The Project Gutenberg EBook of Sonnets from the Portuguese
 by Browning</dc:title>
+         <tufts:displays_in>dl</tufts:displays_in>
          <dc11:description>
            This eBook is for the use of anyone anywhere at no cost and with
 almost no restrictions whatsoever.  You may copy it, give it away or
