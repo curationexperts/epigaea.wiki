@@ -35,3 +35,5 @@ From this point on the process is very similar to New Object Import expect that 
 While the batch in being processed you can view progress on the **Batches** page. The page may not load with your import at the top of the queue. Use the ID sort order filter to force the most recent import (hopefully, yours) to the top of the list.
 
 ![In Progress Raw Metadata Batch Replacement](inprogress-raw.png)
+
+When the status bar says complete, click on the item ID to see a queue of your updated records. Click in to each record to confirm the update was successful.
