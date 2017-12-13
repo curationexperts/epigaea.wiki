@@ -94,7 +94,7 @@ All other fields are optional. See the complete [metadata profile](MIRA-XML-Impo
 Here are some examples of more complicated XML documents:
 
   * [Specifying a Thumbnail](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/sample-with-thumbnail.xml)
-  * [Varying Visibility](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_samples-mixed-visibility.xml)
+  * [Varying Visibility Among Records](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_samples-mixed-visibility.xml)
   * [All the Models, varied file types and visibility](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/mixed_models_sample.xml)
 
 
