@@ -49,6 +49,8 @@ Valid Values for Metadata Fields
 | dc:type | Resource Type | The possible values are the "id" fields in the [Resource Types file](https://github.com/curationexperts/epigaea/blob/master/config/authorities/resource_types.yml) | For example, if you want "image" type, then the value in the XML file should be: `http://purl.org/dc/dcmitype/Image` |
 | edm:rights | Rights | The possible values are the "id" fields in the [Rights Statement file](https://github.com/curationexperts/epigaea/blob/master/config/authorities/rights_statements.yml) | For example, if you want "Attribution 2.0 Generic" rights statement, then the XML file should contain: `http://creativecommons.org/licenses/by/2.0` |
 | tufts:displays_in | Displays In | The possible values are listed in the [Displays file](https://github.com/curationexperts/epigaea/blob/master/config/authorities/displays.yml) | |
+| dc:modified | Date Modified | | Don't use this field.  Anything you put in the XML will be overridden by Hyrax |
+| dc:dateSubmitted | Date Submitted | | Don't use this field.  Anything you put in the XML will be overridden by Hyrax |
 
 Developer Notes
 ---------------
