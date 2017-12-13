@@ -91,7 +91,7 @@ All other fields are optional. See the complete [metadata profile](MIRA-XML-Impo
 
 ### Complex Imports - Sample XML Files
 
-Here are some examples of more complicated xml files:
+Here are some examples of more complicated XML files:
 
  * [Five Records](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_sample.xml)
   * [Specifying a Thumbnail](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/sample-with-thumbnail.xml)
