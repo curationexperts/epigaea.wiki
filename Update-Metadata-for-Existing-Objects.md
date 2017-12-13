@@ -20,7 +20,7 @@ One of the places you can find the item ID is by doing a catalog search.
 
 Below is a snapshot of a code snippet for an updated XML file with two records. Notice the item IDs.
 
-![Item ID](tufts-id.png)
+![Tufts ID](tufts-id.png)
 
 ## Step Three: Import Updated XML
 When you are satisfied with your updates, import the XML via the **Raw Metadata Batch Replacement** page. You will need to log into the MIRA application and navigate to the admin dashboard. The feature is called, "Import Metadata" and can be found in the left-hand column of tasks under the heading "Import/Export." Click on Import Metadata.
