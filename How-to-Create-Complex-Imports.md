@@ -4,9 +4,9 @@ These are instructions for imports that create more than one type of object, or 
 
 #### Step One: Create an XML file with five record elements.
 
-Inside a record's Metadata tag are the two tags that contain the bulk of the record's data: `<technical_metadata>` and `<mira_import>`. Mira_import must contain the `<tufts:filename></tufts:filename>` tag with a path to the file described by the record. `/Users/Imports/Sonnet_1.pdf`, for example.
+A MIRA record's XML must have a metadata tag with a `<mira_import>` tag. Mira_import must contain `<tufts:filename></tufts:filename>` tags for all files attached to the record, a has_model tag, and a displays_in tag. 
 
-Here is a sample XML file with 5 records in it. To prevent copy/paste errors, if you would like to use this file, click on [5_sample.xml](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_sample.xml) and "Save As."
+Here is a sample XML file with five records in it. To prevent copy/paste errors, if you would like to use this file, click on [5_sample.xml](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_sample.xml) and "Save As."
 
 #### Step Two: Create a New Import
 
