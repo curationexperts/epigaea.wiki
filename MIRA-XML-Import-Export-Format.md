@@ -43,7 +43,7 @@ Valid Values for Metadata Fields
 
 | XML Tag | UI Label | Possible Values (XML) | Notes |
 |---------|----------|------------|-------|
-| tufts:filename | n/a | The name of the file you want to attach to the work. | You can add more `<tufts:filename>` tags if you want to add more than one file. | 
+| tufts:filename | n/a | The name of the file you want to attach to the work. | `<tufts:filename type=representative> Oral_History.wav </tufts:filename>` <br /> The `type` attribute can be set to: `representative`, `thumbnail` `transcript` | 
 | tufts:visibility | Public, Tufts University, Private | `open`, `authenticated`, `restricted` | Corresponds to these labels in the UI: Public, Tufts University, Private.  If this tag is missing from the XML file, the work will default to `restricted` visibility. | 
 | model:hasModel | n/a | `Pdf`, `Audio`, `Video`, `Ead`, `Tei`, `GenericObject`, `Image`, `VotingRecord`, `Rcr` | These values are case-sensitive.  For example, "Pdf" cannot be written as "PDF" or "pdf". |
 | dc:type | Resource Type | The possible values are the "id" fields in the [Resource Types file](https://github.com/curationexperts/epigaea/blob/master/config/authorities/resource_types.yml) | For example, if you want "image" type, then the value in the XML file should be: `http://purl.org/dc/dcmitype/Image` |
