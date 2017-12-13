@@ -8,12 +8,12 @@ MIRA provides the ability to import and export data using XML. This document pro
  
 ## Metadata Reference and notes
 For a complete list of all valid metadata fields and their linked data predicates, see the 
- [Tufts MIRA FC4 Metadata Implementation spreadsheet](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_spreadsheet.md). 
+ [Tufts FC4 metadata specification](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_spreadsheet.md). 
 
 ### Controlled vocabularies
 When a field requires specific values from controlled vocabularies, that is documented in the chart on the [metadata profile](MIRA-XML-Import-Export-Format) page.
 
 ### Singular vs multiple values
-Which fields can accept multiple values, and which fields can only accept a single value, is documented in the [Tufts MIRA FC4 Metadata Implementation spreadsheet](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_spreadsheet.md). 
+Which fields can accept multiple values, and which fields can only accept a single value, is documented in the [Tufts FC4 metadata specification](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_spreadsheet.md). 
 
 **Note:** If you try to enter more than one value for a single-valued field, only the first value will be saved.
