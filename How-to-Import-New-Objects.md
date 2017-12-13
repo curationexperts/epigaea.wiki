@@ -95,7 +95,7 @@ Here are some examples of more complicated XML files:
 
  * [Five Records](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_sample.xml)
   * [Specifying a Thumbnail](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/sample-with-thumbnail.xml)
-  * [Varying Visibilty](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_samples-mixed-visibility.xml)
+  * [Varying Visibility](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_samples-mixed-visibility.xml)
 
 ## Step Two: Import the XML file
 Once you have created your XML file (and have gathered the related object(s)), you can import the XML into MIRA via the Archival Content Batch Import page. You can get reach this page from the admin dashboard, in the left-hand column of tasks under the heading "Import/Export." Click on Import Objects.
