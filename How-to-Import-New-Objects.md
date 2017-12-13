@@ -1,4 +1,4 @@
-In order to import objects into the MIRA application you need to create an XML file. The XML file will contain the filenames for files you wish to import, along with metadata describing those files. To create objects, upload this file via the MIRA application. 
+In order to import objects into the MIRA application you need to create an XML file. The XML file will contain the filenames for files you wish to import, along with metadata describing those files. To create objects, upload this file via the MIRA application.
 
 ## Step One: Create an XML file
 Here is a sample XML file. To prevent copy/paste errors, if you would like to use this file, click on [sonnets.xml](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/sonnets.xml) and "Save As."
@@ -84,20 +84,25 @@ If you wish to specify visibility, you can do so using the `tufts:visibility` el
 * authenticated (creates a work restricted to authenticated Tufts University users)
 * restricted (creates a Private work)
 
-If this tag is missing from the XML file, the work will default to `restricted` (Private) visibility. 
+If this tag is missing from the XML file, the work will default to `restricted` (Private) visibility.
 
 ### Other metadata
-All other fields are optional. See the complete [metadata profile](MIRA-XML-Import-Export-Format) for all valid options. This is a simple example, with only one record. You may include as many records as you want. Put each new record in its own ` <record>`. 
+All other fields are optional. See the complete [metadata profile](MIRA-XML-Import-Export-Format) for all valid options. This is a simple example, with only one record. You may include as many records as you want. Put each new record in its own ` <record>`.
 
-### Complex Imports
-For instructions on more complicated importing, for example with multiple file attachments with mixed visibilities, or when creating more than one type of object, see [How to Create Complex Imports](https://github.com/curationexperts/epigaea/wiki/How-to-Create-Complex-Imports).
+### Complex Imports - Sample XML Files
+
+Here are some examples of more complicated xml files:
+
+ * [Five Records](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_sample.xml)
+  * [Specifying a Thumbnail](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/sample-with-thumbnail.xml)
+  * [Varying Visibilty](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/5_samples-mixed-visibility.xml)
 
 ## Step Two: Import the XML file
 Once you have created your XML file (and have gathered the related object(s)), you can import the XML into MIRA via the Archival Content Batch Import page. You can get reach this page from the admin dashboard, in the left-hand column of tasks under the heading "Import/Export." Click on Import Objects.
 
 ![Import Objects](nav-button.png)
 
-From the **Archival Content Batch Import** page select Choose File. Navigate to your XML file and select it. Click Next. 
+From the **Archival Content Batch Import** page select Choose File. Navigate to your XML file and select it. Click Next.
 
 ![XML Import](upload-xml.png)
 
@@ -105,11 +110,11 @@ This will take you to the **Batch Status** page. The yellow warning notification
 
 ![Attach Files](attach-files.png)
 
-Click 'add additional files to batch' to reach the **Upload Files** screen. Click 'Add Files...' and navigate as necessary. After the files complete upload click, "Add Files to Batch." 
+Click 'add additional files to batch' to reach the **Upload Files** screen. Click 'Add Files...' and navigate as necessary. After the files complete upload click, "Add Files to Batch."
 
 ![Attach Files](add-to-batch.png)
 
-When your files have been successfully uploaded you will see a green notification at the top of the **Batch Status** page. Click the 'x' to dismiss this banner. From this page you will be able to see when your batch is 'waiting,' 'in progress' and 'complete.' 
+When your files have been successfully uploaded you will see a green notification at the top of the **Batch Status** page. Click the 'x' to dismiss this banner. From this page you will be able to see when your batch is 'waiting,' 'in progress' and 'complete.'
 
 ![Attach Files](batch-status.png)
 
