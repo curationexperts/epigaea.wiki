@@ -35,4 +35,6 @@ While the batch in being processed you can view progress on the **Batches** page
 
 ![In Progress Raw Metadata Batch Replacement](inprogress-raw.png)
 
-When the status bar says complete, click on the item ID to see a queue of your updated records. Click in to each record to confirm the update was successful.
+When the status read 'Complete,' click on the item ID to go to the Batch status page. This view will give you a queue of all the records that were updated. From here you can go into each record to confirm the update was successful.
+
+![In Progress Raw Metadata Batch Replacement](raw-completed.png)
