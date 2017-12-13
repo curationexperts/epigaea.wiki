@@ -4,7 +4,7 @@ MIRA provides the ability to import and export data using XML. This document pro
 
 1. [Import new objects](How-to-Import-New-Objects)
 1. [Export metadata for existing objects](Export-Metadata-for-Existing-Objects)
-1. Update metadata for existing objects 
+1. [Update metadata for existing objects](Update-Metadata-for-Existing-Objects) 
  
 ## Metadata Reference and notes
 For a complete list of all valid metadata fields and their linked data predicates, see the 
