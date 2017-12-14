@@ -1,7 +1,7 @@
 In order to import objects into the MIRA application you need to create an XML import manifest. This file contains a record corresponding to each new work you want to create.  Each record includes the filename or filenames that should be uploaded and attached to the work along with metadata describing the work. To create works, you first upload the XML import manifest and then select and upload the corresponding content files.
 
-## Step One: Create an XML file
-Here is a sample XML file. To prevent copy/paste errors, if you would like to use this file, click on [sonnets.xml](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/sonnets.xml) and "Save As."
+## Step One: Create an XML manifest
+You can find the full details of the manifest specification on the [MIRA XML Import Export Format](MIRA-XML-Import-Export-Format) page.  We'll walk-through a simple example here.  You can download this file and edit yourself by right-clicking on [sonnets.xml](https://raw.githubusercontent.com/curationexperts/epigaea/master/docs/sonnets.xml) and choosing "Save As." Additional samples for multi-file and multi-work imports are also linked to the [MIRA XML Import Export Format page](MIRA-XML-Import-Export-Format).
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -65,24 +65,24 @@ To bear a gift for mortals, old or young:</dc:abstract>
 </OAI-PMH>
 ```
 ### Required fields
-Some fields are required:
+The following fields are required for each new work you want to create:
 * Specify a filename in `<tufts:filename>`
 * Specify a title in `<dc:title>`
-* Specify a discovery destination in `<tufts:displays_in>`
-  * Valid options include: nowhere, dl, trove, tisch, perseus, elections
+* Specify a discovery portal in `<tufts:displays_in>`
+  * Valid options include: `nowhere`, `dl`, `trove`, `tisch`, `perseus`, `elections`
 * Specify a work type in `<model:hasModel>`
-  * Valid options include: Audio, Ead, GenericObject, Image, Pdf, Rcr, Tei, Video, VotingRecord
+  * Valid options include: `Audio`, `Ead`, `GenericObject`, `Image`, `Pdf`, `Rcr`, `Tei`, `Video`, and `VotingRecord`. **Note:** *these entries are case sensitive*.
 
 ### Visibility
-If you wish to specify visibility, you can do so using the `tufts:visibility` element, like this:
+You can also set the visibility for the new work by providing `tufts:visibility` element, like this:
 ```xml
 <tufts:visibility>open</tufts:visibility>
 ```
 
-. Valid options are:
-* open (creates a work which is Public)
-* authenticated (creates a work restricted to authenticated Tufts University users)
-* restricted (creates a Private work)
+Valid options are:
+* `open` (creates a work which is Public)
+* `authenticated` (creates a work restricted to authenticated Tufts University users)
+* `restricted` (creates a Private work)
 
 If this tag is missing from the XML file, the work will default to `restricted` (Private) visibility.
 
