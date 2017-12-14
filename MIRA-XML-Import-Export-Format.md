@@ -40,6 +40,7 @@ xmlns:terms="http://dl.tufts.edu/terms#" xmlns:edm="http://www.europeana.eu/sche
 
 Valid Values for Metadata Fields
 ---------------
+NOTE: all text values are case-sensitive
 
 | XML Tag | UI Label | Possible Values (XML) | Notes |
 |---------|----------|------------|-------|
