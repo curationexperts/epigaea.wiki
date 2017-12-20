@@ -1,4 +1,4 @@
-### MIRA 4.0 is a Hyrax 2.-based Application for Managing Repository Content 
+### MIRA 4.0 is a Hyrax 2 based Application for Managing Repository Content 
 
 Using MIRA, you can create and manage Tufts digital content including Text, Image, Audio, Video and other types of works. You can manage metadata describing your content, and control aspects like visibility and embargoes. Using the Batch tools lets you create and manage batches of works. 
 
