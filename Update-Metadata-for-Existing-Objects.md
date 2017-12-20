@@ -12,7 +12,7 @@ The second reason is, even if you only need to make changes to one field, **your
 
 
 ## Step Two: Update the XML
-The primary structural difference between the XML you use to import a new object and the XML you use to update one has to do with the filename. Remove the `<tufts:filename> </tufts:filename>` and replace it with `<tufts:id> </tufts:id>` and the item ID for the record you want to update. For multiple records, you will need to do this switcheroo in each `<record>` node.
+The primary structural difference between the XML you use to import a new object and the XML you use to update one has to do with the filename. Remove the `<tufts:filename> </tufts:filename>` and replace it with `<tufts:id> </tufts:id>` and the item ID for the record you want to update. For multiple records, you will need to make this change in each `<record>` node. If you start by exporting metadata from MIRA, that export file pre-populated with the appropriate `<tufts:id>` elements.
 
 One of the places you can find the item ID is by doing a catalog search. 
 
