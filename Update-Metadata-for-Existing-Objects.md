@@ -27,14 +27,14 @@ When you are satisfied with your updates, import the XML via the **Raw Metadata 
 
 ![Import Button](import-metadata-button.png)
 
-From this point on the process is very similar to New Object Import expect that you will not be attaching files. From the Raw Metadata Batch Replacement page, select the updated XML file for upload. 
+From this point on the process is very similar to New Object Import except that you will not be attaching files. From the Raw Metadata Batch Replacement page, select the updated XML file for upload. 
 
 ![Raw Metadata Batch Replacement](raw-import.png)
 
-While the batch in being processed you can view progress on the **Batches** page. The page may not load with your import at the top of the queue. Use the ID sort order filter to force the most recent import (hopefully, yours) to the top of the list.
+While the batch is being processed you can view progress on the **Batches** page. The page may not load with your import at the top of the queue. Use the ID sort order filter to force the most recent import (hopefully, yours) to the top of the list.
 
 ![In Progress Raw Metadata Batch Replacement](inprogress-raw.png)
 
-When the status read 'Complete,' click on the item ID to go to the Batch status page. This view will give you a queue of all the records that were updated. From here you can go into each record to confirm the update was successful.
+When the status reads 'Complete,' click on the item ID to go to the Batch status page. This view will give you a queue of all the records that were updated. From here you can go into each record to confirm the update was successful.
 
 ![Completed Raw Metadata Batch Replacement](raw-completed.png)
