@@ -8,7 +8,7 @@ Steps to batch export XML can be found on the Wiki [here](Export-Metadata-for-Ex
 
 There are a few reasons we recommend updating a fresh export of the object metadata. First, this ensures you are working with the most up-to-date data. When you import your updated XML the application will overwrite the metadata that's there, so it's a good idea to save a copy of your export file, just in case you need to return something to its original state. 
 
-The second reason is, even if you only need to make changes to one field, **your updated XML must include all of the original metadata fields associated with the object.** That is, if you wish to keep them. For example, if the abstract is missing in your updated XML file, the abstract will be removed from the record.
+The second reason is, even if you only need to make changes to one field, **your updated XML must include all of the original metadata fields associated with the object.** For example, if the abstract is missing in your updated XML file, the abstract will be removed from the record.
 
 
 ## Step Two: Update the XML
