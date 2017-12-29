@@ -11,8 +11,9 @@ Many of the functions provided by MIRA (and Hyrax) are designed to be easy to un
 1. [Update metadata for existing objects](Update-Metadata-for-Existing-Objects) 
  
 ## Metadata Reference and notes
-For a complete list of all valid metadata fields see the  
-[Tufts FC4 metadata specification](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_spreadsheet.md). 
+### Term list
+For a complete list of all valid metadata fields see the [MIRA Metadata Profile](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_profile.md). 
 
 ### Controlled vocabularies
-When a field requires specific values from controlled vocabularies, that is documented in the chart on the  [metadata profile](MIRA-XML-Import-Export-Format) page.
+Some export-import fields use controlled vocabularies.  For a complete list of fields with vocabulary constraints 
+and corresponding input values, please see the [MIRA XML Import Export Format](MIRA-XML-Import-Export-Format) page.
