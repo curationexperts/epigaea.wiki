@@ -87,7 +87,7 @@ Valid options are:
 If this tag is missing from the XML file, the work will default to `restricted` (Private) visibility.
 
 ### Other metadata
-All other fields are optional. See the complete [metadata profile](MIRA-XML-Import-Export-Format) for all valid options. This is a simple example, with only one record. You may include as many records as you want. Put each new record in its own ` <record>`.
+All other fields are optional. See the complete [MIRA Metadata Profile](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_profile.md) for all valid options. This is a simple example, with only one record. You may include as many records as you want. Put each new record in its own ` <record>`.
 
 ### Complex Imports - Sample XML Files
 
