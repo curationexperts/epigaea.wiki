@@ -6,7 +6,7 @@ To start the process, follow the instructions to select works and [Export Existi
 ## Step Two: Update the XML
 Using the tools of your choice, edit the metadata export file created in **Step One**. The export and import functions use the same file format.  You can add, modify, or delete any predicates listed in the [MIRA Metadata Profile](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_profile.md).  
 
-Any predicate listed as being multivalued may have zero or more entries in the import record.  Any predicate listed as being single valued will only read the first value in the import record, even if there are multiple entries for that predicate in the record.  Deleting an existing field from the exported file will cause that value to be deleted on re-import.
+Any predicate listed as being multivalued may have zero or more entries in the import record.  Any predicate listed as being single valued will only read the first value in the import record, even if there are multiple entries for that predicate in the record.  Modifying the content of a metadata field will cause that value to be changed on re-import. Deleting an existing field from the exported file will cause that value to be deleted on re-import.
 
 A valid import file will require the proper overall structure with at least `<tufts:id>`, `<dc:title>`, `<tufts:displays_in>`, and `<tufts:visibility>` defined for each record.  In addition, the ID must match the ID of an existing work in the repository or the importer will report an error.
 
