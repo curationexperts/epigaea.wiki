@@ -14,7 +14,7 @@ tags. Each record *must* have a `<mira_import>` tag containing the document meta
 MIRA Import Metadata
 --------------------
 
-Metadata within a `<mira_import>` is defined according to the [Tufts FC4 metadata specification](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_spreadsheet.md). 
+Metadata within a `<mira_import>` is defined according to the [MIRA Metadata Profile](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_profile.md). 
 
 Additionally, there are several internal metadata tags: `<terms:id>`, `<terms:filename>`, `<model:hasModel>`. How terms are handled varies slightly across MIRA's various import and export features:
 
