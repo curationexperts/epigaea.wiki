@@ -6,7 +6,7 @@ and access interactions with Tufts digital content.
 
 Many of the functions provided by MIRA (and Hyrax) are designed to be easy to understand directly via the user interface.  Some functions like batch import and metadata export & import are rich and complex enough that they can benefit from additional documentation which can be found below.
 
-1. [Importing new objects](How-to-Import-New-Objects)
+1. [Importing new objects](Importing-New-Objects)
 1. [Export metadata from existing objects](Export-Metadata-for-Existing-Objects)
 1. [Update metadata for existing objects](Update-Metadata-for-Existing-Objects) 
  
