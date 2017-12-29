@@ -12,10 +12,10 @@ Once you have selected all the records you would like to export, click the "Expo
 
 ![Export Button](export-button.png)
 
-While your metadata download is being compiled you will be able to monitor the status from the **Batch Status** page. While in process, the *Download* field will read "N/A." 
+While your metadata download is being compiled you will be able to monitor the status from the **Batch Status** page. While in process, the **Download** field will read "N/A." 
 
 ![In Progress Export](inprogress-export.png)
 
-When the export is done the status will read "Complete" and there will be a link next to the *Download* field. Clicking on the link will download the XML metadata file to your local computer. 
+When the export is done the status will read "Complete" and there will be a link next to the **Download** field. Clicking on the link will download the XML metadata file to your local computer. 
 
 ![Completed Export Download](export-download.png)
