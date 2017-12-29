@@ -1,29 +1,17 @@
-The MIRA application also makes it possible to use import services to update metadata on records already existing within the repository. The process is similar to importing new objects. Again, you will need an XML file. However, this time you will be providing a unique identifier for each record you wish to update, along with the metadata to add or replace. 
-
-**NOTE:** The recommended best practice for producing this file would be to first, export metadata for the records you want to update, make changes to the file, and then import it. 
-
+MIRA supports the export and re-import of metadata to allow metadata normalization using external tools.  A single file format is used for Metadata Export, Metadata Import, and Batch Object Import.  The file format is described in detail on the [MIRA XML Import Export Format](MIRA-XML-Import-Export-Format) page and a complete list of valid metadata terms can be found in the [MIRA Metadata Profile](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_profile.md)
 
 ## Step One: Export XML for Existing Records
-Steps to batch export XML can be found on the Wiki [here](Export-Metadata-for-Existing-Objects).
-
-There are a few reasons we recommend updating a fresh export of the object metadata. First, this ensures you are working with the most up-to-date data. When you import your updated XML the application will overwrite the metadata that's there, so it's a good idea to save a copy of your export file, just in case you need to return something to its original state. 
-
-The second reason is, even if you only need to make changes to one field, **your updated XML must include all of the original metadata fields associated with the object.** For example, if the abstract is missing in your updated XML file, the abstract will be removed from the record.
-
+To start the process, follow the instructions to select works and [Export Existing Metadata](Export-Existing-Metadata).  
 
 ## Step Two: Update the XML
-The primary structural difference between the XML you use to import a new object and the XML you use to update one has to do with the filename. Remove the `<tufts:filename> </tufts:filename>` and replace it with `<tufts:id> </tufts:id>` and the item ID for the record you want to update. For multiple records, you will need to make this change in each `<record>` node. If you start by exporting metadata from MIRA, that export file pre-populated with the appropriate `<tufts:id>` elements.
+Using the tools of your choice, edit the metadata export file created in **Step One**. The export and import functions use the same file format.  You can add, modify, or delete any predicates listed in the [MIRA Metadata Profile](https://github.com/curationexperts/epigaea/blob/master/docs/metadata_profile.md).  
 
-One of the places you can find the item ID is by doing a catalog search. 
+Any predicate listed as being multivalued may have zero or more entries in the import record.  Any predicate listed as being single valued will only read the first value in the import record, even if there are multiple entries for that predicate in the record.  Deleting an existing field from the exported file will cause that value to be deleted on re-import.
 
-![Item ID](terms-id.png)
-
-Below is a snapshot of a code snippet for an updated XML file with two records. Notice the item IDs.
-
-![Tufts ID](tufts-id.png)
+A valid import file will require the proper overall structure with at least `<tufts:id>`, `<dc:title>`, `<tufts:displays_in>`, and `<tufts:visibility>` defined for each record.  In addition, the ID must match the ID of an existing work in the repository or the importer will report an error.
 
 ## Step Three: Import Updated XML
-When you are satisfied with your updates, import the XML via the **Raw Metadata Batch Replacement** page. You will need to log into the MIRA application and navigate to the admin dashboard. The feature is called, "Import Metadata" and can be found in the left-hand column of tasks under the heading "Import/Export." Click on Import Metadata.
+When you are satisfied with your modifications, import the updated XML manifest via the **Raw Metadata Batch Replacement** page. You will need to log into the MIRA application and navigate to the admin dashboard. The feature is called, "Import Metadata" and can be found in the left-hand column of tasks under the heading "Import/Export." Click on Import Metadata.
 
 ![Import Button](import-metadata-button.png)
 
